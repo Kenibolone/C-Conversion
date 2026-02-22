@@ -1,0 +1,1 @@
+This repo was made out of pure boredom and masochy as I embark on the journey of converting all of my previous repos' source code from Emb C++ to Emb C. 
