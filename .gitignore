@@ -1,0 +1,15 @@
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+
+# VS Code
+.vscode/
+
+# Python env
+.env/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
