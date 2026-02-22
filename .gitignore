@@ -3,13 +3,9 @@ build/
 sdkconfig
 sdkconfig.old
 
-# VS Code
+# IDE
 .vscode/
 
-# Python env
-.env/
-__pycache__/
-
 # OS
-.DS_Store
 Thumbs.db
+.DS_Store
